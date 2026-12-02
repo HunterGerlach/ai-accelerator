@@ -17,6 +17,9 @@ spec:
     featureStoreAdmin: true        # Feast admin UI
     connectionTest: true           # test S3/URI/OCI connections
     deploymentWizardYAMLViewer: true
+    # MCP (Technology Preview) - AI hub > MCP servers pages
+    mcpCatalog: true
+    mcpRegistry: true
     # GenAI Studio suite (OGX managed, plugins deployed, tempo + trustyai present)
     agentOps: true
     agentsCatalog: true

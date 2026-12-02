@@ -1,0 +1,11 @@
+# Enable the MCP Lifecycle Operator (Technology Preview) so the AI hub
+# MCP Catalog can deploy MCPServer workloads. Docs list OCP 4.22+ as the
+# prerequisite; validated empirically on this 4.21 SNO.
+apiVersion: datasciencecluster.opendatahub.io/v2
+kind: DataScienceCluster
+metadata:
+  name: default-dsc
+spec:
+  components:
+    mcplifecycleoperator:
+      managementState: Managed

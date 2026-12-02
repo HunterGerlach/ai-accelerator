@@ -11,3 +11,6 @@ patches:
   - path: patch-odhDashboardConfig-full-features.yaml
     target:
       kind: OdhDashboardConfig
+  - path: patch-datasciencecluster-mcp.yaml
+    target:
+      kind: DataScienceCluster
