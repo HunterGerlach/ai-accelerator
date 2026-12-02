@@ -7,3 +7,7 @@ commonAnnotations:
 resources:
   - ../../../instance-3.x/overlays/eus-3.5-maas
   - ../../../operator/overlays/eus-3.5
+patches:
+  - path: patch-odhDashboardConfig-full-features.yaml
+    target:
+      kind: OdhDashboardConfig

@@ -1,0 +1,33 @@
+# Full 3.5 dashboard feature set for the CPU+MaaS profile.
+# Every backing UI plugin/operator is deployed; these flags surface them.
+# Keep maasAuthPolicies unset - removed from the CRD in 3.5 (webhook rejects it).
+apiVersion: opendatahub.io/v1alpha
+kind: OdhDashboardConfig
+metadata:
+  name: odh-dashboard-config
+  namespace: redhat-ods-applications
+spec:
+  dashboardConfig:
+    # MaaS / external-model testing
+    vLLMDeploymentOnMaaS: true     # deploy vLLM models through MaaS from the wizard
+    llmGatewayField: true          # gateway selection in deployment wizard
+    aiAssetCustomEndpoints: true   # custom endpoints for AI assets in GenAI Studio
+    # evaluation / data management
+    disableLMEval: false           # LM Evaluation features (eval-hub deployed)
+    featureStoreAdmin: true        # Feast admin UI
+    connectionTest: true           # test S3/URI/OCI connections
+    deploymentWizardYAMLViewer: true
+    # GenAI Studio suite (OGX managed, plugins deployed, tempo + trustyai present)
+    agentOps: true
+    agentsCatalog: true
+    agentConfigManagement: true
+    automl: true
+    autorag: true
+    promptManagement: true
+    genAiTracing: true
+    guardrails: true               # needs a per-project guardrails orchestrator to use
+    # CPU-only cluster: hide the GPUaaS infrastructure page
+    gpuaas: false
+  genAiStudioConfig:
+    aiAssetCustomEndpoints:
+      externalProviders: true      # allow OpenAI/Gemini/Anthropic-style external providers
