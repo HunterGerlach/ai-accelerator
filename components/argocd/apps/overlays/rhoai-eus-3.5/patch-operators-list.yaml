@@ -55,4 +55,4 @@ spec:
         url: https://kubernetes.default.svc
         values:
           name: tempo-operator
-          path: components/operators/tempo/operator/overlays/stable
+          path: components/operators/tempo-operator/operator/overlays/stable
