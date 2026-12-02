@@ -6,3 +6,7 @@ metadata:
 spec:
   dashboardConfig:
     externalModels: true
+    # Enables the "Models as a Service" tab in the dashboard Model Catalog
+    # (guide Phase 4: without this flag users never see the MaaS view even
+    # though aigateway.modelsAsAService=Managed provisions the backend).
+    modelAsService: true
